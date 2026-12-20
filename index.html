@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Portafolio SANT1_223</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Portafolio web de SANT1_223, editor de video para gamers, streamers y creadores de contenido. Incluye clips editados en vertical que se reproducen en la página, servicios, ilustraciones y datos de contacto. Diseño oscuro con acentos morados y azules eléctricos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout: portada a dos columnas, secciones separadas por líneas, clips verticales escalonados. Dark-first morado/azul eléctrico. */
+:root{color-scheme:dark;--bg:#07060f;--panel:#12102a;--violet:#8b3dff;--blue:#1e6bff;--cyan:#27d3ff;--fg:#f3f1ff;--muted:#a9a4cc;--line:#26224a;--h:'Anton','Impact','Arial Narrow',sans-serif;--b:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--b);font-size:17px;line-height:1.6;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));overflow-x:hidden;background-image:linear-gradient(rgba(139,61,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(139,61,255,.07) 1px,transparent 1px);background-size:64px 64px}
+.wrap{max-width:1160px;margin:0 auto;position:relative}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--h);font-weight:400;text-transform:uppercase;line-height:.95;text-wrap:balance}
+.tag{font-weight:700;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.hl{color:#4fa3ff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0}
+.top b{font-family:var(--h);font-weight:400;letter-spacing:.08em;font-size:22px}
+.top nav{display:flex;gap:22px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;flex-wrap:wrap}
+.top nav a{color:var(--muted)}.top nav a:hover,.top nav a:focus-visible{color:var(--cyan);outline:none}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none;z-index:-1}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:40px 0 80px;position:relative}
+.hero h1{font-size:clamp(3.4rem,13vw,9.5rem)}
+.hero h2{font-size:clamp(2.4rem,8vw,5.6rem);color:transparent;-webkit-text-stroke:2px var(--violet);margin-top:4px}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:44ch;margin-top:24px}
+.photo{border:2px solid var(--violet);border-radius:6px;box-shadow:0 0 60px rgba(139,61,255,.45),12px 12px 0 var(--blue);overflow:hidden;aspect-ratio:4/5;justify-self:center;width:min(100%,420px)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:62% 40%;display:block}
+section{padding:72px 0;border-top:1px solid var(--line);position:relative}
+h2.t{font-size:clamp(2.4rem,7vw,5rem);margin-bottom:34px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.about p{font-size:1.15rem;color:#dcd8f5;max-width:56ch}
+.about p b{color:var(--cyan);font-weight:700}
+.stats{display:flex;gap:36px;margin-top:32px;flex-wrap:wrap}
+.stats div{border-top:3px solid var(--violet);padding-top:8px}
+.stats strong{display:block;font-family:var(--h);font-weight:400;font-size:3rem;line-height:1}
+.stats span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tools{display:grid;gap:12px}
+.tool{background:var(--panel);border:1px solid rgba(139,61,255,.45);border-left:6px solid var(--violet);padding:14px 20px;font-family:var(--h);font-size:1.6rem;text-transform:uppercase;letter-spacing:.03em}
+.tool:nth-child(even){border-left-color:var(--blue)}
+.tool.m{font-family:var(--b);font-size:1rem;color:var(--muted);text-transform:none}
+.clips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+.clip:nth-child(even){margin-top:28px}
+.clip video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border:2px solid var(--violet);border-radius:6px;display:block}
+.clip:nth-child(even) video{border-color:var(--blue)}
+.clip h3{font-size:1.5rem;margin:12px 0 2px}.clip small{color:var(--muted);font-size:14px}
+.yt{display:inline-flex;align-items:center;gap:14px;margin-top:40px;border:2px solid var(--cyan);padding:14px 24px;border-radius:6px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 0 30px rgba(39,211,255,.2)}
+.yt i{border-left:16px solid var(--cyan);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.yt:hover,.yt:focus-visible{background:rgba(39,211,255,.1);outline:none}
+.serv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sv{background:var(--panel);border:1px solid rgba(139,61,255,.4);border-top:4px solid var(--violet);padding:22px;min-height:190px}
+.sv:nth-child(3n+2){border-top-color:var(--blue)}.sv:nth-child(3n){border-top-color:var(--cyan)}
+.sv em{font-style:normal;font-family:var(--h);color:var(--cyan);letter-spacing:.1em;font-size:1.1rem}
+.sv h3{font-size:1.55rem;margin:10px 0}
+.sv p{color:var(--muted);font-size:.95rem;line-height:1.5}
+.bar{display:flex;justify-content:flex-end;gap:10px;margin:-12px 0 16px}
+.bar button{background:none;border:1px solid var(--line);color:var(--fg);width:44px;height:44px;border-radius:50%;font-size:18px;cursor:pointer}
+.bar button:hover,.bar button:focus-visible{border-color:var(--cyan);color:var(--cyan);outline:none}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--violet) var(--panel)}
+.gal figure{flex:0 0 min(80%,330px);scroll-snap-align:start;min-width:0;background:var(--panel);border:2px solid var(--violet);border-radius:6px;overflow:hidden}
+.gal figure:nth-child(even){border-color:var(--blue)}
+.gal img{width:100%;height:460px;object-fit:contain;display:block}
+.cwrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:flex;align-items:center;gap:18px;background:var(--panel);border:1px solid rgba(139,61,255,.45);border-left:6px solid var(--violet);padding:13px 20px;min-width:0}
+.cl a:nth-child(even),.cl div:nth-child(even){border-left-color:var(--blue)}
+.cl a:hover,.cl a:focus-visible{border-color:var(--cyan);outline:none}
+.cl b{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);width:96px;flex:none}
+.cl span{overflow-wrap:anywhere;min-width:0}
+.arch{border:2px solid var(--cyan);border-radius:999px 999px 6px 6px;overflow:hidden;aspect-ratio:3/4;width:min(100%,360px);justify-self:center;box-shadow:0 0 60px rgba(39,211,255,.3)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:60% 35%;display:block}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;letter-spacing:.1em}
+@media(max-width:900px){.clips,.serv{grid-template-columns:repeat(2,minmax(0,1fr))}.hero,.about,.cwrap{grid-template-columns:1fr}.photo{order:-1;width:min(100%,320px)}.arch{order:-1}}
+@media(max-width:480px){.clips{gap:10px}.serv{grid-template-columns:1fr}.gal img{height:400px}.cl b{width:78px}.top nav{gap:14px}}
+</style>
+<div class="wrap">
+<header class="top"><b>SANT1_223</b><nav><a href="#sobre-mi">Sobre mí</a><a href="#ediciones">Ediciones</a><a href="#servicios">Servicios</a><a href="#ilustraciones">Ilustraciones</a><a href="#contacto">Contacto</a></nav></header>
+<div class="hero"><div class="glow" style="width:480px;height:480px;background:var(--violet);left:-200px;top:-100px"></div><div class="glow" style="width:420px;height:420px;background:var(--blue);right:-100px;bottom:-100px"></div>
+<div><div class="tag">Portafolio 2026</div><h1>SANT1<span class="hl">_223</span></h1><h2>Video editor</h2><p>Edición para gamers, streamers y creadores de contenido.</p></div>
+<div class="photo"><img src="img/foto.jpg" alt="Santiago, SANT1_223, con audífonos azules"></div></div>
+
+<section id="sobre-mi"><div class="tag">Sobre mí</div><h2 class="t">Hola, soy <span class="hl">Santiago</span></h2>
+<div class="about"><div><p>Soy Santiago, mejor conocido como <b>SANT1_223</b>. Soy creador de contenido y streamer. Me gusta hacer un poco de todo: gaming, música, streams y contenido para redes sociales. Llevo 2 años editando y disfruto crear contenido dinámico, entretenido y visualmente atractivo.</p>
+<div class="stats"><div><strong>18</strong><span>Años</span></div><div><strong>2</strong><span>Años editando</span></div></div></div>
+<div class="tools"><div class="tag" style="margin:0">Programas que utilizo</div><div class="tool">Adobe Premiere Pro</div><div class="tool">Adobe After Effects</div><div class="tool">CapCut</div><div class="tool">DaVinci Resolve</div><div class="tool">Paint Tool SAI</div><div class="tool m">+ Otras herramientas creativas</div></div></div></section>
+
+<section id="ediciones"><div class="tag">Proyectos de edición</div><h2 class="t">Mis <span class="hl">ediciones</span></h2>
+<div class="clips">
+<div class="clip"><video controls playsinline preload="metadata" poster="img/poster1.jpg"><source src="media/clip1.mp4" type="video/mp4"></video><h3>Edición 01</h3><small>Video vertical · 23 s</small></div>
+<div class="clip"><video controls playsinline preload="metadata" poster="img/poster2.jpg"><source src="media/clip2.mp4" type="video/mp4"></video><h3>Edición 02</h3><small>Gaming · 54 s</small></div>
+<div class="clip"><video controls playsinline preload="metadata" poster="img/poster3.jpg"><source src="media/clip3.mp4" type="video/mp4"></video><h3>Edición 03</h3><small>Minecraft Experience · 1:28</small></div>
+<div class="clip"><video controls playsinline preload="metadata" poster="img/poster4.jpg"><source src="media/clip4.mp4" type="video/mp4"></video><h3>Edición 04</h3><small>Stream y gaming · 29 s</small></div>
+</div>
+<a class="yt" href="https://youtu.be/nOTyLHrqZEo"><i></i>Ver video en YouTube</a></section>
+
+<section id="servicios"><div class="tag">Qué puedo hacer por ti</div><h2 class="t">Servicios de <span class="hl">edición</span></h2>
+<div class="serv">
+<div class="sv"><em>YT</em><h3>Videos largos</h3><p>Edición de videos largos para YouTube.</p></div>
+<div class="sv"><em>9:16</em><h3>TikToks, Reels y Shorts</h3><p>Formato vertical, ritmo rápido y listo para publicar.</p></div>
+<div class="sv"><em>LIVE</em><h3>Clips de streams</h3><p>Clips y momentos destacados de tus transmisiones.</p></div>
+<div class="sv"><em>Aa</em><h3>Subtítulos animados</h3><p>Texto dinámico que mantiene la atención.</p></div>
+<div class="sv"><em>FX</em><h3>Efectos y transiciones</h3><p>Efectos visuales y transiciones para dar dinamismo.</p></div>
+<div class="sv"><em>+</em><h3>Contenido para creadores</h3><p>Edición adaptada al estilo de cada creador.</p></div>
+<div class="sv"><em>IMG</em><h3>Miniaturas</h3><p>Diseño de miniaturas para YouTube.</p></div>
+<div class="sv"><em>ART</em><h3>Recursos gráficos</h3><p>Recursos gráficos e ilustraciones.</p></div>
+</div></section>
+
+<section id="ilustraciones"><div class="tag">Ilustración y diseño</div><h2 class="t">Trabajos <span class="hl">gráficos</span></h2>
+<div class="bar"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+<div class="gal" id="gal">
+<figure><img src="img/art1.jpg" alt="Ilustración con Kirby" loading="lazy"></figure>
+<figure><img src="img/art2.jpg" alt="Ilustración con armadura verde número 117" loading="lazy"></figure>
+<figure><img src="img/art3.png" alt="Ilustración de un personaje con alas y halo" loading="lazy"></figure>
+<figure><img src="img/art4.jpg" alt="Ilustración de una persona con un gato" loading="lazy"></figure>
+</div></section>
+
+<section id="contacto"><div class="tag">Contacto</div><h2 class="t">Trabajemos <span class="hl">juntos</span></h2>
+<div class="cwrap"><div class="cl">
+<a href="https://www.tiktok.com/@sant1_223"><b>TikTok</b><span>@sant1_223</span></a>
+<a href="https://www.instagram.com/sant1.torres_"><b>Instagram</b><span>@sant1.torres_</span></a>
+<a href="https://x.com/s22313ti"><b>X</b><span>@s22313ti</span></a>
+<a href="https://youtu.be/nOTyLHrqZEo"><b>YouTube</b><span>youtu.be/nOTyLHrqZEo</span></a>
+<div><b>Teléfono</b><span>55 4806 8313</span></div>
+<div><b>Correo</b><span>sntiagotorrs@gmail.com</span></div>
+</div><div class="arch"><img src="img/foto.jpg" alt="Santiago, SANT1_223"></div></div></section>
+<footer><span>SANT1_223</span><span>Video editor</span></footer>
+</div>
+<script>
+var g=document.getElementById('gal');function step(d){g.scrollBy({left:d*(g.firstElementChild.offsetWidth+18),behavior:'smooth'})}
+document.getElementById('prev').onclick=function(){step(-1)};document.getElementById('next').onclick=function(){step(1)};
+</script>
+
+</body></html>
